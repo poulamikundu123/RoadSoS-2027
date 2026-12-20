@@ -1,0 +1,22 @@
+{
+  "name": "RoadSoS — Road Accident Emergency Help",
+  "short_name": "RoadSoS",
+  "description": "Mobile-first offline SOS, 2G SMS packet, first aid, and hospital coordination.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#FAFAF8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Send SOS", "url": "/?sos=1" },
+    { "name": "First Aid", "url": "/triage" },
+    { "name": "Hospitals", "url": "/map" }
+  ]
+}

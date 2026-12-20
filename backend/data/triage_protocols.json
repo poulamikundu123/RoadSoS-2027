@@ -1,0 +1,446 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    "WHO Basic Emergency Care (public reference concepts)",
+    "ICRC / International Red Cross First Aid principles",
+    "MoRTH India Good Samaritan & Road Safety public guidance"
+  ],
+  "emergency_numbers": {
+    "erss": "112",
+    "ambulance": "108",
+    "nhai_highway": "1033",
+    "police": "100",
+    "fire": "101"
+  },
+  "disclaimer": {
+    "en": "First-aid guidance only — not a substitute for trained paramedics or a doctor. Call 108/112 immediately for emergencies.",
+    "hi": "यह केवल प्राथमिक उपचार मार्गदर्शन है — डॉक्टर या एम्बुलेंस टीम का विकल्प नहीं। आपात स्थिति में तुरंत 108/112 पर कॉल करें।",
+    "or": "ଏହା କେବଳ ପ୍ରାଥମିକ ଚିକିତ୍ସା ମାର୍ଗଦର୍ଶନ — ଡାକ୍ତର କିମ୍ବା ଆମ୍ବୁଲାନ୍ସ ଦଳର ବିକଳ୍ପ ନୁହେଁ। ଜରୁରୀ ପରିସ୍ଥିତିରେ ତୁରନ୍ତ 108/112 କୁ କଲ୍ କରନ୍ତୁ।"
+  },
+  "ui_labels": {
+    "en": {
+      "do_not": "DO NOT",
+      "scene_check": "Check scene safety first (traffic, fire, fuel leak).",
+      "call_now": "Call 108 / 112"
+    },
+    "hi": {
+      "do_not": "ऐसा बिल्कुल न करें",
+      "scene_check": "पहले घटनास्थल की सुरक्षा जाँचें (ट्रैफिक, आग, ईंधन रिसाव)।",
+      "call_now": "108 / 112 पर कॉल करें"
+    },
+    "or": {
+      "do_not": "ଏହା ଆଦୌ କରନ୍ତୁ ନାହିଁ",
+      "scene_check": "ପ୍ରଥମେ ଘଟଣାସ୍ଥଳର ସୁରକ୍ଷା ଯାଞ୍ଚ କରନ୍ତୁ (ଟ୍ରାଫିକ୍, ନିଆଁ, ଇନ୍ଧନ ଲିକ୍)।",
+      "call_now": "108 / 112 କୁ କଲ୍ କରନ୍ତୁ"
+    }
+  },
+  "cards": [
+    {
+      "id": "fire_fuel",
+      "flag_code": "FIR",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Fire or Fuel Leak",
+        "hi": "आग या ईंधन रिसाव",
+        "or": "ନିଆଁ କିମ୍ବା ଇନ୍ଧନ ଲିକ୍"
+      },
+      "steps": {
+        "en": [
+          "Move yourself and anyone able to walk at least 30 m upwind.",
+          "Switch off vehicle ignition only if safe to reach.",
+          "Warn oncoming traffic with hazards or reflective object."
+        ],
+        "hi": [
+          "खुद को और चलने में सक्षम लोगों को हवा की विपरीत दिशा में कम से कम 30 मीटर दूर ले जाएँ।",
+          "अगर सुरक्षित हो तभी वाहन का इग्निशन बंद करें।",
+          "आने वाले वाहनों को चेतावनी दें।"
+        ],
+        "or": [
+          "ନିଜକୁ ଏବଂ ଚାଲିପାରୁଥିବା ଲୋକଙ୍କୁ ପବନର ବିପରୀତ ଦିଗରେ ଅତି କମରେ 30 ମିଟର ଦୂରକୁ ନିଅନ୍ତୁ।",
+          "ସୁରକ୍ଷିତ ଥିଲେ ହିଁ ଗାଡ଼ିର ଇଗ୍ନିସନ୍ ବନ୍ଦ କରନ୍ତୁ।",
+          "ଆସୁଥିବା ଗାଡ଼ିଗୁଡ଼ିକୁ ସତର୍କ କରନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT light matches, smoke, or rush back into a burning vehicle.",
+        "hi": "माचिस/सिगरेट बिल्कुल न जलाएँ और जलते वाहन में वापस न जाएँ।",
+        "or": "ଦିଆସିଲି/ସିଗାରେଟ୍ ଜଳାନ୍ତୁ ନାହିଁ ଏବଂ ଜଳୁଥିବା ଗାଡ଼ି ଭିତରକୁ ଫେରନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 101 (Fire) and 108/112 immediately.",
+        "hi": "तुरंत 101 (दमकल) और 108/112 पर कॉल करें।",
+        "or": "ତୁରନ୍ତ 101 (ଅଗ୍ନିଶମ) ଏବଂ 108/112 କୁ କଲ୍ କରନ୍ତୁ।"
+      }
+    },
+    {
+      "id": "not_breathing",
+      "flag_code": "NBR",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Not Breathing",
+        "hi": "साँस नहीं ले रहे",
+        "or": "ନିଶ୍ୱାସ ନେଉନାହାଁନ୍ତି"
+      },
+      "steps": {
+        "en": [
+          "Call 108/112 on speakerphone immediately.",
+          "Place victim flat on a firm surface; check airway is clear.",
+          "Start firm, fast chest compressions (center of chest, 100–120/min)."
+        ],
+        "hi": [
+          "तुरंत स्पीकरफ़ोन पर 108/112 पर कॉल करें।",
+          "मरीज़ को सख़्त सतह पर सीधा लिटाएँ और साँस का रास्ता जाँचें।",
+          "छाती के बीच में तेज़ व गहरा दबाव शुरू करें (100–120 बार/मिनट)।"
+        ],
+        "or": [
+          "ତୁରନ୍ତ ସ୍ପିକରଫୋନରେ 108/112 କୁ କଲ୍ କରନ୍ତୁ।",
+          "ଆହତଙ୍କୁ କଠିନ ସମତଳ ସ୍ଥାନରେ ଶୁଆଇ ଶ୍ୱାସପଥ ସଫା ଥିବା ଯାଞ୍ଚ କରନ୍ତୁ।",
+          "ଛାତିର ମଧ୍ୟ ଭାଗରେ ଦ୍ରୁତ ଓ ଦୃଢ଼ ଚାପ ଦିଅନ୍ତୁ (100–120 ଥର/ମିନିଟ୍)।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT waste time giving water or slapping the face.",
+        "hi": "पानी पिलाने या चेहरे पर मारने में समय बर्बाद न करें।",
+        "or": "ପାଣି ପିଆଇବା କିମ୍ବା ମୁହଁରେ ମାରିବାରେ ସମୟ ନଷ୍ଟ କରନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 NOW — continue compressions until ambulance takes over.",
+        "hi": "अभी 108/112 पर कॉल करें — एम्बुलेंस आने तक दबाव जारी रखें।",
+        "or": "ଏବେ ହିଁ 108/112 କୁ କଲ୍ କରନ୍ତୁ — ଆମ୍ବୁଲାନ୍ସ ପହଞ୍ଚିବା ଯାଏଁ ଜାରି ରଖନ୍ତୁ।"
+      }
+    },
+    {
+      "id": "unconscious",
+      "flag_code": "UNC",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Unconscious Victim",
+        "hi": "बेहोश घायल व्यक्ति",
+        "or": "ଅଚେତ ଆହତ ବ୍ୟକ୍ତି"
+      },
+      "steps": {
+        "en": [
+          "Check breathing; do NOT move unless fire or flood danger exists.",
+          "Loosen tight collars/belts and keep airway monitored.",
+          "Stay with victim, keep warm, and guide ambulance to landmark."
+        ],
+        "hi": [
+          "साँस जाँचें; आग या पानी का ख़तरा न हो तो व्यक्ति को न हिलाएँ।",
+          "कसा कॉलर या बेल्ट ढीला करें और साँस पर नज़र रखें।",
+          "घायल के पास रहें, गर्म रखें और एम्बुलेंस को रास्ता बताएँ।"
+        ],
+        "or": [
+          "ନିଶ୍ୱାସ ଯାଞ୍ଚ କରନ୍ତୁ; ନିଆଁ କିମ୍ବା ବନ୍ୟା ବିପଦ ନ ଥିଲେ ଆହତଙ୍କୁ ଘୁଞ୍ଚାନ୍ତୁ ନାହିଁ।",
+          "କଡ଼ା କଲାର କିମ୍ବା ବେଲ୍ଟ ଢିଲା କରନ୍ତୁ ଓ ନିଶ୍ୱାସ ଉପରେ ନଜର ରଖନ୍ତୁ।",
+          "ଆହତଙ୍କ ପାଖରେ ରୁହନ୍ତୁ ଏବଂ ଆମ୍ବୁଲାନ୍ସକୁ ସଠିକ୍ ସ୍ଥାନ ଦେଖାନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT pour water into the mouth or shake the head.",
+        "hi": "मुँह में पानी बिल्कुल न डालें और सिर न हिलाएँ।",
+        "or": "ପାଟିରେ ପାଣି ଦିଅନ୍ତୁ ନାହିଁ କିମ୍ବା ମୁଣ୍ଡ ହଲାନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 immediately — high risk of head or brain injury.",
+        "hi": "तुरंत 108/112 पर कॉल करें — सिर/मस्तिष्क की गंभीर चोट का ख़तरा।",
+        "or": "ତୁରନ୍ତ 108/112 କୁ କଲ୍ କରନ୍ତୁ — ମୁଣ୍ଡ କିମ୍ବା ମସ୍ତିଷ୍କ ଆଘାତର ବିପଦ ଅଛି।"
+      }
+    },
+    {
+      "id": "severe_bleeding",
+      "flag_code": "BLD",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Severe Bleeding",
+        "hi": "गंभीर रक्तस्राव",
+        "or": "ଅଧିକ ରକ୍ତସ୍ରାବ"
+      },
+      "steps": {
+        "en": [
+          "Press firmly directly on the wound with a clean cloth; do not release.",
+          "If cloth soaks through, add another cloth on top — keep pressing.",
+          "Protect yourself from blood contact using gloves/plastic wrap if handy."
+        ],
+        "hi": [
+          "साफ़ कपड़े से घाव पर सीधा और मज़बूत दबाव बनाए रखें; छोड़ें नहीं।",
+          "कपड़ा भीग जाए तो हटाएँ नहीं, ऊपर दूसरा कपड़ा रखकर दबाएँ।",
+          "उपलब्ध हो तो दस्ताने या प्लास्टिक की परत का उपयोग करें।"
+        ],
+        "or": [
+          "ସଫା କପଡ଼ାରେ ଘା ଉପରେ ସିଧାସଳଖ ଓ ଦୃଢ଼ ଚାପ ଦିଅନ୍ତୁ; ଛାଡ଼ନ୍ତୁ ନାହିଁ।",
+          "କପଡ଼ା ଭିଜିଗଲେ ହଟାନ୍ତୁ ନାହିଁ, ଉପରେ ଆଉ ଏକ କପଡ଼ା ରଖି ଚାପ ଜାରି ରଖନ୍ତୁ।",
+          "ସମ୍ଭବ ହେଲେ ଗ୍ଲୋଭସ୍ କିମ୍ବା ପ୍ଲାଷ୍ଟିକ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT remove embedded objects or keep peeking under the cloth.",
+        "hi": "घाव में फँसी वस्तु को न निकालें और बार-बार कपड़ा हटाकर न देखें।",
+        "or": "ଘା ଭିତରେ ଲାଗିଥିବା ବସ୍ତୁ ବାହାର କରନ୍ତୁ ନାହିଁ ଏବଂ ବାରମ୍ବାର କପଡ଼ା ହଟାଇ ଦେଖନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 immediately — note blood group if known.",
+        "hi": "तुरंत 108/112 पर कॉल करें — यदि ब्लड ग्रुप पता हो तो बताएँ।",
+        "or": "ତୁରନ୍ତ 108/112 କୁ କଲ୍ କରନ୍ତୁ — ବ୍ଲଡ୍ ଗ୍ରୁପ୍ ଜଣାଥିଲେ ଜଣାନ୍ତୁ।"
+      }
+    },
+    {
+      "id": "spinal_injury",
+      "flag_code": "SPN",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Suspected Neck or Spine Injury",
+        "hi": "गर्दन या रीढ़ की चोट की आशंका",
+        "or": "ବେକ କିମ୍ବା ମେରୁଦଣ୍ଡ ଆଘାତ ଆଶଙ୍କା"
+      },
+      "steps": {
+        "en": [
+          "Keep the head, neck, and back straight and still in one line.",
+          "Ask the conscious victim not to turn their head or sit up.",
+          "Wait for ambulance crew with a spinal board unless life is in danger."
+        ],
+        "hi": [
+          "सिर, गर्दन और पीठ को एक सीधी रेखा में बिल्कुल स्थिर रखें।",
+          "होश में हों तो घायल से सिर न मोड़ने और न उठने को कहें।",
+          "जान का ख़तरा न हो तो स्पाइनल बोर्ड वाली एम्बुलेंस का इंतज़ार करें।"
+        ],
+        "or": [
+          "ମୁଣ୍ଡ, ବେକ ଏବଂ ପିଠିକୁ ଗୋଟିଏ ସିଧା ରେଖାରେ ସ୍ଥିର ରଖନ୍ତୁ।",
+          "ଚେତା ଥିଲେ ଆହତଙ୍କୁ ମୁଣ୍ଡ ନ ବୁଲାଇବାକୁ ଓ ନ ଉଠିବାକୁ କୁହନ୍ତୁ।",
+          "ଜୀବନ ପ୍ରତି ବିପଦ ନ ଥିଲେ ସ୍ପାଇନାଲ୍ ବୋର୍ଡ ଥିବା ଆମ୍ବୁଲାନ୍ସକୁ ଅପେକ୍ଷା କରନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT move head, neck, or spine — do NOT lift into an auto/car.",
+        "hi": "सिर, गर्दन या रीढ़ को न हिलाएँ और जबरदस्ती ऑटो/कार में न बैठाएँ।",
+        "or": "ମୁଣ୍ଡ, ବେକ କିମ୍ବା ମେରୁଦଣ୍ଡ ହଲାନ୍ତୁ ନାହିଁ ଏବଂ ଅଟୋ/କାର୍‌ରେ ବୋହି ନିଅନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 immediately for ambulance immobilization.",
+        "hi": "तुरंत 108/112 पर कॉल करें — प्रशिक्षित एम्बुलेंस टीम आवश्यक है।",
+        "or": "ତୁରନ୍ତ 108/112 କୁ କଲ୍ କରନ୍ତୁ — ପ୍ରଶିକ୍ଷିତ ଆମ୍ବୁଲାନ୍ସ ଦଳ ଆବଶ୍ୟକ।"
+      }
+    },
+    {
+      "id": "helmet_2w",
+      "flag_code": "HELMET_2W",
+      "severity_floor": "MD",
+      "title": {
+        "en": "Two-Wheeler Helmet Caution",
+        "hi": "दोपहिया हेलमेट सावधानी",
+        "or": "ଦୁଇଚକିଆ ହେଲମେଟ୍ ସତର୍କତା"
+      },
+      "steps": {
+        "en": [
+          "Leave the helmet ON if the rider is breathing and has neck pain.",
+          "Open the visor gently so the rider can breathe and speak clearly.",
+          "Support the helmet sides steadily if the rider is drowsy."
+        ],
+        "hi": [
+          "अगर सवार साँस ले रहा है और गर्दन में दर्द है तो हेलमेट न उतारें।",
+          "साँस लेने में आसानी के लिए सिर्फ़ वाइज़र धीरे से ऊपर करें।",
+          "चक्कर/बेहोशी होने पर हेलमेट के दोनों किनारों को स्थिर पकड़ें।"
+        ],
+        "or": [
+          "ଆରୋହୀ ନିଶ୍ୱାସ ନେଉଥିଲେ ଓ ବେକରେ ଯନ୍ତ୍ରଣା ଥିଲେ ହେଲମେଟ୍ କାଢ଼ନ୍ତୁ ନାହିଁ।",
+          "ନିଶ୍ୱାସ ନେବା ସହଜ କରିବାକୁ କେବଳ ଭାଇଜର୍ ଧୀରେ ଖୋଲନ୍ତୁ।",
+          "ଆହତ ଢଳିପଡ଼ୁଥିଲେ ହେଲମେଟ୍‌ର ଦୁଇ ପାର୍ଶ୍ୱକୁ ସ୍ଥିର ଭାବେ ଧରନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT yank off a helmet after a crash unless airway is blocked.",
+        "hi": "साँस न रुकने तक दुर्घटना के बाद हेलमेट झटके से न उतारें।",
+        "or": "ଶ୍ୱାସ ବନ୍ଦ ନ ହୋଇଥିଲେ ଦୁର୍ଘଟଣା ପରେ ହେଲମେଟ୍ ଟାଣି କାଢ଼ନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 if rider is confused, vomiting, or hit head hard.",
+        "hi": "यदि सवार भ्रमित हो, उल्टी करे या सिर पर तेज़ चोट लगी हो तो 108/112 पर कॉल करें।",
+        "or": "ଯଦି ଆହତ ବିଭ୍ରାନ୍ତ ହୁଅନ୍ତି, ବାନ୍ତି କରନ୍ତି କିମ୍ବା ମୁଣ୍ଡରେ ଆଘାତ ଲାଗିଛି ତେବେ 108/112 କୁ କଲ୍ କରନ୍ତୁ।"
+      }
+    },
+    {
+      "id": "trapped",
+      "flag_code": "TRP",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Victim Trapped in Vehicle",
+        "hi": "वाहन में फँसे घायल",
+        "or": "ଗାଡ଼ି ଭିତରେ ଫସିଥିବା ଆହତ"
+      },
+      "steps": {
+        "en": [
+          "Call 108/112 and 101 (Fire/Rescue) with exact GPS/highway marker.",
+          "Reassure the victim calmly through the window and stop visible bleeding.",
+          "Keep bystanders back and traffic diverted around the crash."
+        ],
+        "hi": [
+          "सटीक लोकेशन/माइलस्टोन के साथ 108/112 और 101 (रेस्क्यू) पर कॉल करें।",
+          "खिड़की से घायल को शांत रखें और दिखते रक्तस्राव पर दबाव बनाएँ।",
+          "भीड़ को दूर रखें और ट्रैफिक सुरक्षित दिशा में मोड़ें।"
+        ],
+        "or": [
+          "ସଠିକ୍ GPS/ମାଇଲ୍‌ଖୁଣ୍ଟ ସହିତ 108/112 ଏବଂ 101 (ଉଦ୍ଧାର ଦଳ) କୁ କଲ୍ କରନ୍ତୁ।",
+          "ଝରକା ପାଖରୁ ଆହତଙ୍କୁ ଆଶ୍ୱାସନା ଦିଅନ୍ତୁ ଓ ରକ୍ତସ୍ରାବ ରୋକନ୍ତୁ।",
+          "ଭିଡ଼ ଦୂରେଇ ରଖନ୍ତୁ ଓ ଟ୍ରାଫିକ୍ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT force-pull a pinned limb before rescue cutters arrive.",
+        "hi": "रेस्क्यू टीम आने से पहले फँसे हुए अंग को जबरदस्ती न खींचें।",
+        "or": "ଉଦ୍ଧାର ଦଳ ଆସିବା ପୂର୍ବରୁ ଫସିଥିବା ଅଙ୍ଗକୁ ଜବରଦସ୍ତି ଟାଣନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 + 101 immediately — extrication team required.",
+        "hi": "तुरंत 108/112 और 101 पर कॉल करें — रेस्क्यू कटर टीम की ज़रूरत है।",
+        "or": "ତୁରନ୍ତ 108/112 ଏବଂ 101 କୁ କଲ୍ କରନ୍ତୁ — ଉଦ୍ଧାର ଦଳ ଆବଶ୍ୟକ।"
+      }
+    },
+    {
+      "id": "child_victim",
+      "flag_code": "CHD",
+      "severity_floor": "CR",
+      "title": {
+        "en": "Child Crash Victim",
+        "hi": "घायल बच्चा",
+        "or": "ଆହତ ଶିଶୁ"
+      },
+      "steps": {
+        "en": [
+          "Always treat child road crashes as CRITICAL and call 108/112 immediately.",
+          "Speak gently, keep the child warm, and apply direct pressure to bleeding.",
+          "Keep neck and back still if impact was moderate or severe."
+        ],
+        "hi": [
+          "बच्चे की सड़क दुर्घटना को हमेशा गंभीर मानें और तुरंत 108/112 पर कॉल करें।",
+          "शांत आवाज़ में बात करें, गर्म रखें और रक्तस्राव पर सीधा दबाव दें।",
+          "तेज़ टक्कर होने पर गर्दन और पीठ स्थिर रखें।"
+        ],
+        "or": [
+          "ଶିଶୁଙ୍କ ସଡ଼କ ଦୁର୍ଘଟଣାକୁ ସର୍ବଦା ଗମ୍ଭୀର ମନେକରନ୍ତୁ ଓ ତୁରନ୍ତ 108/112 କୁ କଲ୍ କରନ୍ତୁ।",
+          "ନରମ ସ୍ୱରରେ କଥା ହୁଅନ୍ତୁ, ଉଷ୍ମ ରଖନ୍ତୁ ଓ ରକ୍ତସ୍ରାବରେ ଚାପ ଦିଅନ୍ତୁ।",
+          "ଜୋର ଧକ୍କା ହୋଇଥିଲେ ବେକ ଓ ପିଠି ସ୍ଥିର ରଖନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT leave a child alone or assume calm means no internal injury.",
+        "hi": "बच्चे को अकेला न छोड़ें; शांत दिखने का मतलब चोट न होना नहीं है।",
+        "or": "ଶିଶୁଙ୍କୁ ଏକୁଟିଆ ଛାଡ଼ନ୍ତୁ ନାହିଁ; ଶାନ୍ତ ଥିବା ଅର୍ଥ ଭିତର ଆଘାତ ନାହିଁ ବୋଲି ନୁହେଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 NOW — request pediatric trauma readiness.",
+        "hi": "अभी 108/112 पर कॉल करें — बाल आपातकाल तैयारी की सूचना दें।",
+        "or": "ଏବେ ହିଁ 108/112 କୁ କଲ୍ କରନ୍ତୁ — ଶିଶୁ ଜରୁରୀକାଳୀନ ପ୍ରସ୍ତୁତି ଜଣାନ୍ତୁ।"
+      }
+    },
+    {
+      "id": "burns",
+      "flag_code": "BRN",
+      "severity_floor": "MD",
+      "title": {
+        "en": "Burn Injury",
+        "hi": "जलने की चोट",
+        "or": "ପୋଡ଼ା ଆଘାତ"
+      },
+      "steps": {
+        "en": [
+          "Cool the burn gently under cool (not icy) running water for 10–20 minutes.",
+          "Remove rings/watches near the area before swelling starts.",
+          "Cover loosely with a clean, non-fluffy cloth or sterile dressing."
+        ],
+        "hi": [
+          "जले हिस्से पर 10–20 मिनट तक सामान्य ठंडा (बर्फ़ीला नहीं) बहता पानी डालें।",
+          "सूजन आने से पहले अँगूठी/घड़ी धीरे से उतार दें।",
+          "साफ़, बिना रोएँ वाले कपड़े से हल्के ढकें।"
+        ],
+        "or": [
+          "ପୋଡ଼ିଥିବା ସ୍ଥାନରେ 10–20 ମିନିଟ୍ ସାଧାରଣ ଥଣ୍ଡା (ବରଫ ନୁହେଁ) ବହୁଥିବା ପାଣି ଢାଳନ୍ତୁ।",
+          "ଫୁଲିବା ପୂର୍ବରୁ ମୁଦି/ଘଣ୍ଟା ଧୀରେ ବାହାର କରନ୍ତୁ।",
+          "ସଫା କପଡ଼ାରେ ହାଲୁକା ଭାବେ ଢାଙ୍କି ରଖନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT apply ice, butter, toothpaste, oil, or pop blisters.",
+        "hi": "बर्फ़, मक्खन, टूथपेस्ट या तेल न लगाएँ और फफोले न फोड़ें।",
+        "or": "ବରଫ, ଲହୁଣୀ, ଟୁଥ୍‌ପେଷ୍ଟ କିମ୍ବା ତେଲ ଲଗାନ୍ତୁ ନାହିଁ ଏବଂ ଫୋଟକା ଫାଟନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 soon — urgent for face, airway, hands, or large burns.",
+        "hi": "जल्द 108/112 पर कॉल करें — चेहरे, साँस या बड़े हिस्से के जलने पर तुरंत अस्पताल ज़रूरी।",
+        "or": "ଶୀଘ୍ର 108/112 କୁ କଲ୍ କରନ୍ତୁ — ମୁହଁ, ଶ୍ୱାସପଥ କିମ୍ବା ବଡ଼ ପୋଡ଼ା ପାଇଁ ତୁରନ୍ତ ଚିକିତ୍ସା ଆବଶ୍ୟକ।"
+      }
+    },
+    {
+      "id": "fracture",
+      "flag_code": "FRC",
+      "severity_floor": "MD",
+      "title": {
+        "en": "Suspected Fracture",
+        "hi": "हड्डी टूटने की आशंका",
+        "or": "ହାଡ଼ ଭଙ୍ଗା ଆଶଙ୍କା"
+      },
+      "steps": {
+        "en": [
+          "Keep the injured limb still in the position you found it.",
+          "Pad gently around it with folded cloth/clothing to reduce movement.",
+          "Monitor fingers/toes for coldness, numbness, or heavy swelling."
+        ],
+        "hi": [
+          "चोटिल हाथ या पैर को उसी स्थिति में स्थिर रखें।",
+          "हिलना रोकने के लिए आसपास मुड़े हुए कपड़े से सहारा दें।",
+          "उँगलियों में सुन्नपन, ठंडापन या तेज़ सूजन पर नज़र रखें।"
+        ],
+        "or": [
+          "ଆଘାତ ଲାଗିଥିବା ହାତ ବା ଗୋଡ଼କୁ ଯେପରି ଅଛି ସେହି ଅବସ୍ଥାରେ ସ୍ଥିର ରଖନ୍ତୁ।",
+          "ଘୁଞ୍ଚିବାରୁ ରୋକିବା ପାଇଁ ଚାରିପାଖରେ କପଡ଼ା ଦେଇ ସହାୟତା କରନ୍ତୁ।",
+          "ଆଙ୍ଗୁଠିରେ ବଧିରାପଣ, ଥଣ୍ଡା କିମ୍ବା ଅଧିକ ଫୁଲା ଉପରେ ନଜର ରଖନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT attempt to straighten the limb or push bone back in.",
+        "hi": "टेढ़े अंग को सीधा करने या हड्डी अंदर धकेलने की कोशिश न करें।",
+        "or": "ବଙ୍କା ଅଙ୍ଗକୁ ସିଧା କରିବାକୁ କିମ୍ବା ହାଡ଼ ଭିତରକୁ ଠେଲିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ ନାହିଁ।"
+      },
+      "call_note": {
+        "en": "Call 108/112 soon — arrange safe immobilization and X-ray.",
+        "hi": "जल्द 108/112 पर कॉल करें — सुरक्षित स्थिरीकरण और एक्स-रे ज़रूरी।",
+        "or": "ଶୀଘ୍ର 108/112 କୁ କଲ୍ କରନ୍ତୁ — ସୁରକ୍ଷିତ ବନ୍ଧା ଓ ଏକ୍ସ-ରେ ଆବଶ୍ୟକ।"
+      }
+    },
+    {
+      "id": "general_minor",
+      "flag_code": "GENERAL_MINOR",
+      "severity_floor": "MN",
+      "title": {
+        "en": "Minor Scrapes / Shock Check",
+        "hi": "हल्की खरोंच / सामान्य जाँच",
+        "or": "ସାମାନ୍ୟ କ୍ଷତ / ସାଧାରଣ ଯାଞ୍ଚ"
+      },
+      "steps": {
+        "en": [
+          "Move safely off the road shoulder away from traffic.",
+          "Rinse minor scrapes with clean drinking water and cover cleanly.",
+          "Watch for delayed dizziness, vomiting, or worsening pain."
+        ],
+        "hi": [
+          "ट्रैफिक से दूर सड़क किनारे सुरक्षित स्थान पर आएँ।",
+          "हल्की खरोंच को साफ़ पीने के पानी से धोकर साफ़ पट्टी से ढकें।",
+          "चक्कर, उल्टी या बढ़ते दर्द जैसे लक्षणों पर नज़र रखें।"
+        ],
+        "or": [
+          "ଟ୍ରାଫିକ୍‌ଠାରୁ ଦୂରରେ ରାସ୍ତା କଡ଼ର ସୁରକ୍ଷିତ ସ୍ଥାନକୁ ଯାଆନ୍ତୁ।",
+          "ସାମାନ୍ୟ କ୍ଷତକୁ ସଫା ପିଇବା ପାଣିରେ ଧୋଇ ସଫା କପଡ଼ାରେ ଢାଙ୍କନ୍ତୁ।",
+          "ମୁଣ୍ଡ ବୁଲାଇବା, ବାନ୍ତି କିମ୍ବା ବଢ଼ୁଥିବା ଯନ୍ତ୍ରଣା ଉପରେ ନଜର ରଖନ୍ତୁ।"
+        ]
+      },
+      "do_not": {
+        "en": "Do NOT ignore head bumps even if the person walks away smiling.",
+        "hi": "सिर की हल्की टक्कर को नज़रअंदाज़ न करें, भले ही व्यक्ति ठीक दिखे।",
+        "or": "ମୁଣ୍ଡରେ ଲାଗିଥିବା ଧକ୍କାକୁ ଅବହେଳା କରନ୍ତୁ ନାହିଁ, ଆହତ ଠିକ୍ ଦେଖାଗଲେ ମଧ୍ୟ।"
+      },
+      "call_note": {
+        "en": "Visit nearest PHC/CHC; call 108/112 if any danger sign appears.",
+        "hi": "नज़दीकी PHC/CHC जाएँ; कोई भी ख़तरे का लक्षण दिखे तो 108/112 पर कॉल करें।",
+        "or": "ନିକଟସ୍ଥ PHC/CHC ଯାଆନ୍ତୁ; କୌଣସି ବିପଦ ଲକ୍ଷଣ ଦେଖାଦେଲେ 108/112 କୁ କଲ୍ କରନ୍ତୁ।"
+      }
+    }
+  ]
+}

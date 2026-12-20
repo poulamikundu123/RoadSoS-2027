@@ -1,0 +1,140 @@
+/* RoadSoS Design Tokens — Utilitarian Field Minimalism
+ * Warm monochrome canvas + flat 1px structure + functional signal accents.
+ * No gradients, no drop shadows, no Inter/Roboto/Open Sans, no pill primary CTAs.
+ */
+
+:root {
+  /* Warm Monochrome Surface System */
+  --canvas: #FAFAF8;
+  --surface: #FFFFFF;
+  --surface-recessed: #F2F1EC;
+  --surface-hover: #F5F4F0;
+  --border: #E5E4DF;
+  --border-strong: #CECCC4;
+
+  /* Ink Hierarchy (no absolute #000000 for running body copy) */
+  --ink: #141517;
+  --ink-body: #2A2C30;
+  --ink-muted: #63656B;
+  --ink-subtle: #8A8C91;
+  --ink-inverse: #FAFAF8;
+
+  /* Functional Signal Colors (used strictly for life-safety & status meaning) */
+  --signal-red: #C81E2B;
+  --signal-red-hover: #A51622;
+  --signal-red-soft: #FBEBEC;
+  --signal-red-text: #8F1620;
+
+  --field-green: #1A6B4A;
+  --field-green-hover: #14553B;
+  --field-green-soft: #EBF4EF;
+  --field-green-text: #17593E;
+
+  --caution-soft: #FCF3DF;
+  --caution-text: #9A5B00;
+  --caution-border: #E8D29D;
+
+  --info-soft: #E1F3FE;
+  --info-text: #1F6C9F;
+
+  /* Typography */
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Crisp Radii (no rounded-full primary buttons or large cards) */
+  --radius-kbd: 4px;
+  --radius-btn: 6px;
+  --radius-card: 10px;
+  --radius-pill: 9999px;
+
+  /* Spacing Scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Layout Dimensions */
+  --rail-width: 224px;
+  --topbar-height: 52px;
+  --bottom-nav-height: 62px;
+  --max-reading: 1040px;
+  --max-wide: 1200px;
+
+  /* Ultra-flat Elevation */
+  --shadow-none: none;
+  --shadow-hover: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--canvas);
+  color: var(--ink-body);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin: 0;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 15px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

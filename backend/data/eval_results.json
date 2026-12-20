@@ -1,0 +1,109 @@
+{
+  "generated_at_utc": "2026-12-20T10:06:05.135206Z",
+  "sms_codec": {
+    "total_cases": 60,
+    "fits_single_gsm7_sms": 60,
+    "single_sms_rate": 1.0,
+    "roundtrip_ok": 60,
+    "roundtrip_rate": 1.0,
+    "max_septets_observed": 154,
+    "cases_safely_truncated": 0,
+    "malformed_safely_rejected": "4/4"
+  },
+  "crash_detector": {
+    "disclaimer": "Evaluated on SYNTHETIC MODELED accelerometer waveforms (NOT real physical vehicle crash telemetry). phone_drop and gravel_vibration are included intentionally to report honest false-positive risk.",
+    "config_version": "1.0.0",
+    "total_traces": 140,
+    "tp": 40,
+    "tn": 74,
+    "fp": 26,
+    "fn": 0,
+    "precision": 0.6061,
+    "recall": 1.0,
+    "f1": 0.7547,
+    "per_scenario": {
+      "impact_2w": {
+        "expected_crash": true,
+        "runs": 20,
+        "triggered": 20,
+        "rate": 1.0
+      },
+      "rollover_4w": {
+        "expected_crash": true,
+        "runs": 20,
+        "triggered": 20,
+        "rate": 1.0
+      },
+      "pothole_rural": {
+        "expected_crash": false,
+        "runs": 20,
+        "triggered": 1,
+        "rate": 0.05
+      },
+      "speed_breaker": {
+        "expected_crash": false,
+        "runs": 20,
+        "triggered": 0,
+        "rate": 0.0
+      },
+      "hard_brake": {
+        "expected_crash": false,
+        "runs": 20,
+        "triggered": 0,
+        "rate": 0.0
+      },
+      "gravel_vibration": {
+        "expected_crash": false,
+        "runs": 20,
+        "triggered": 5,
+        "rate": 0.25
+      },
+      "phone_drop": {
+        "expected_crash": false,
+        "runs": 20,
+        "triggered": 20,
+        "rate": 1.0
+      }
+    }
+  },
+  "triage_protocols": {
+    "total_checks": 36,
+    "passed": 36,
+    "pass_rate": 1.0,
+    "critical_recall": 1.0,
+    "do_not_coverage": 1.0,
+    "cards_per_language": {
+      "en": 11,
+      "hi": 11,
+      "or": 11
+    }
+  },
+  "capability_routing": {
+    "status": "completed",
+    "verified_facilities": 370,
+    "sample_points": 30,
+    "secondary_transfers_avoided": 19,
+    "avoidance_rate": 0.6333,
+    "avg_extra_eta_min": 15.53,
+    "per_region": {
+      "odisha_nh16": {
+        "sample_points": 10,
+        "secondary_transfers_avoided": 5,
+        "avoidance_rate": 0.5,
+        "avg_extra_eta_min": 4.58
+      },
+      "malda_40km": {
+        "sample_points": 10,
+        "secondary_transfers_avoided": 6,
+        "avoidance_rate": 0.6,
+        "avg_extra_eta_min": 14.62
+      },
+      "siliguri_40km": {
+        "sample_points": 10,
+        "secondary_transfers_avoided": 8,
+        "avoidance_rate": 0.8,
+        "avg_extra_eta_min": 23.05
+      }
+    }
+  }
+}

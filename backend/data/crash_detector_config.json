@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "sample_rate_hz": 50,
+  "impact_peak_g": 4.2,
+  "min_sustained_samples": 3,
+  "sustained_g": 2.6,
+  "jerk_threshold_g_per_s": 85.0,
+  "post_impact_window_s": 2.0,
+  "post_impact_still_std_g": 0.45,
+  "post_impact_min_tilt_deg": 35.0,
+  "cancel_countdown_seconds": 15,
+  "notes": "Shared config consumed by both frontend DeviceMotion detector and scripts/eval_crash.py. Thresholds are conservative heuristics for PoC demonstration — real field calibration requires labeled vehicle/phone crash telemetry."
+}
