@@ -4,6 +4,12 @@ Offline-first pre-hospital emergency response web app built for **Road Safety Ha
 
 RoadSoS helps crash victims, bystanders, hospitals, and district coordinators bridge the Golden-Hour gap on low-connectivity Indian roads — with zero mandatory paid API keys, zero login wall during an emergency, single-file SQLite storage, and honest disclosure of every measured limit.
 
+> **Submission Links (Team Esencia · Theme 03)**
+> - **Idea Submission (PDF):** https://drive.google.com/file/d/10o1L79i2VOcBymMmBBquc-LsU6DtTTsi/view?usp=sharing
+> - **Pitch Deck (9 slides, PDF):** https://drive.google.com/file/d/1eMiJfL69t3A5i4hqVS3YEu7oy3fVehLN/view?usp=sharing
+> - **Demo Video (≤2 min):** https://drive.google.com/file/d/1kx673VZ_pRI20tp18m9QQDiSXkZdNmtM/view?usp=drive_link
+> - **GitHub Repository:** https://github.com/poulamikundu123/RoadSoS-2027
+
 ---
 
 ## Table of Contents
@@ -14,9 +20,11 @@ RoadSoS helps crash victims, bystanders, hospitals, and district coordinators br
 4. [Setup and Run Guide](#4-setup-and-run-guide)
 5. [Data Sources, Stack, and Cost](#5-data-sources-stack-and-cost)
 6. [Verification, Evaluation Results, and Honest Limits](#6-verification-evaluation-results-and-honest-limits)
-7. [API Reference and Repository Layout](#7-api-reference-and-repository-layout)
-8. [Future Scope](#8-future-scope)
-9. [Credits and Team](#9-credits-and-team)
+7. [Demo Video and Pitch Deck Links](#7-demo-video-and-pitch-deck-links)
+8. [Team](#8-team)
+9. [API Reference and Repository Layout](#9-api-reference-and-repository-layout)
+10. [Future Scope](#10-future-scope)
+11. [Credits and References](#11-credits-and-references)
 
 ---
 
@@ -48,6 +56,23 @@ RoadSoS is a **Progressive Web App (PWA)** backed by a **FastAPI + single-file S
 - **Three-role access control with separate views and progressive privacy:** **Rider / Guest**, **Hospital / Blood Bank**, and **District Coordinator** each get a dedicated workspace, navigation menu, and mobile bottom bar. **Test results** (`/benchmarks`) is restricted to **Coordinator** accounts in the UI, and hospitals see only an anonymized triage summary and approximate coordinates until they explicitly accept a case, which atomically locks the case and reveals identity, phone, allergies, and exact coordinates.
 - **Plain-English interface:** Every page avoids raw database enums and technical jargon so stressed riders, bystanders, and hospital staff can scan actions quickly.
 - **Direct India emergency dialing:** Quick-dial links for **112** (Emergency), **108** (Ambulance), **1033** (Highway), **100** (Police), and **101** (Fire) appear across primary flows.
+
+### Screenshots
+
+| Emergency Home (`/`) | Capability-Matched Hospital Map (`/map`) |
+| :---: | :---: |
+| ![Emergency Home](docs/screenshots/home.png) | ![Hospital Map](docs/screenshots/map.jpg) |
+| Zero-login SOS, emergency text preview, honest sensor status & quick first-aid cards | Skips under-equipped nearest clinic (*Araidanga Hospital*) → *SDH, Rajmahal* (`+14.4 min`) |
+
+| Offline First Aid (`/triage`) | Hospital Inbox (`/facility`) |
+| :---: | :---: |
+| ![Offline First Aid](docs/screenshots/triage.png) | ![Hospital Inbox](docs/screenshots/facility.png) |
+| Deterministic ABC/START cards with `DO NOT` warnings & read-aloud | AIIMS Bhubaneswar Trauma Center desk: live Open/Full toggle, radius & SMS decoder |
+
+| District Coordinator Overview (`/admin`) | Test Results & Known Limits (`/benchmarks`) |
+| :---: | :---: |
+| ![Coordinator Overview](docs/screenshots/admin.png) | ![Test Results](docs/screenshots/benchmarks.png) |
+| District KPIs across 370 facilities, alerts & audit log | Honest synthetic crash evaluation disclosing false positives |
 
 ### Scope Discipline (Intentionally Left Out)
 
@@ -414,7 +439,27 @@ Sample critical cases (unconscious + heavy bleeding) placed near smaller rural f
 
 ---
 
-## 7. API Reference and Repository Layout
+## 7. Demo Video and Pitch Deck Links
+
+| Deliverable | Format | Link |
+| --- | --- | --- |
+| **Idea Submission** | PDF (Card 01, all 8 points) | https://drive.google.com/file/d/10o1L79i2VOcBymMmBBquc-LsU6DtTTsi/view?usp=sharing |
+| **Pitch Deck (9 slides)** | PDF (≤50 MB) | https://drive.google.com/file/d/1eMiJfL69t3A5i4hqVS3YEu7oy3fVehLN/view?usp=sharing |
+| **Demo Video (≤2 min)** | Google Drive (Viewer access) | https://drive.google.com/file/d/1kx673VZ_pRI20tp18m9QQDiSXkZdNmtM/view?usp=drive_link |
+| **Source Code Repository** | GitHub | https://github.com/poulamikundu123/RoadSoS-2027 |
+
+---
+
+## 8. Team
+
+| Member | Role | Primary Responsibilities |
+| --- | --- | --- |
+| **Raj Khan** | Backend | FastAPI architecture, SQLite schema and WAL setup, 3-role RBAC authentication, atomic accept flow, GSM-7 SMS codec, deterministic triage engine, capability-matched routing, crash detector service, facility data curation, evaluation suite, and pytest coverage. |
+| **Poulami Kundu** | Frontend | React 19 + Vite PWA interface, responsive mobile-first layouts, emergency SOS flow and medical card, offline first-aid UI, interactive Leaflet hospital map, crash detector replay monitor, hospital inbox and coordinator dashboards, accessibility, and plain-English UX copy. |
+
+---
+
+## 9. API Reference and Repository Layout
 
 Full REST contract details are maintained in [`backend/API_CONTRACT.md`](backend/API_CONTRACT.md).
 
@@ -429,11 +474,13 @@ Full REST contract details are maintained in [`backend/API_CONTRACT.md`](backend
 ### Repository Layout
 
 ```text
-Road-Safety-2027/
+RoadSoS-2027/
   README.md                          # Complete documentation (this file)
   setup.bat                          # One-click Windows setup (370 hospitals + evals + optional .env accounts)
   start.bat                          # Starts backend (8000) + frontend (5173) and opens app
   stop.bat                           # Stops both servers and closes terminals cleanly
+  docs/
+    screenshots/                     # App screenshots embedded in README.md (home, map, triage, facility, admin, benchmarks)
   backend/
     main.py                          # FastAPI entry point, middleware, optional SPA mount
     config.py                        # __file__-anchored paths and env settings
@@ -469,13 +516,13 @@ Road-Safety-2027/
       lib/                           # api.js, smsCodec.js, crashDetector.js, i18n.js, labels.js
       styles/                        # design-tokens.css, app.css
   scripts/
-    curate_osm_facilities.py         # Rebuilds facilities_seed.json from Overpass + govt overrides
+    curate_osm_facilities.py         # Rebuilds facilities_seed.json from cached Overpass dump + govt overrides
     run_evals.py                     # Runs offline checks and writes eval_results.json
 ```
 
 ---
 
-## 8. Future Scope
+## 10. Future Scope
 
 1. **Native mobile companion app (Android / iOS):** Ship a dedicated mobile app that solves the core browser limits of a PWA — persistent background and locked-screen crash detection (foreground service on Android / CoreMotion on iOS), reliable OS-level hourly reminder notifications when crash detection is paused even if the app is completely closed, louder emergency sirens that override silent mode during the 15-second cancel countdown, zero iOS Safari per-session permission prompts, direct SMS fallback integration, and optional Bluetooth / smart-helmet sensor pairing.
 2. **Real-world sensor validation and model tuning:** Replace synthetic waveforms with anonymized, consented real riding data (rural potholes, speed breakers, unpaved gravel, controlled drops) to lower false positives while preserving recall.
@@ -488,17 +535,10 @@ Road-Safety-2027/
 
 ---
 
-## 9. Credits and Team
+## 11. Credits and References
 
 ### Open Data, Libraries, and References
 
 - **Map and facility data:** OpenStreetMap contributors (via Overpass API), plus publicly listed government hospital designations (AIIMS Bhubaneswar, SCB Cuttack, Capital Hospital Bhubaneswar, Khordha DHH, Malda Medical College & Hospital, North Bengal Medical College & Hospital, Siliguri District Hospital).
 - **First-aid guidance references:** Public WHO, ICRC, and Red Cross emergency first-aid principles.
 - **Software and design assets:** FastAPI, SQLAlchemy, Pydantic, React, Vite, React Router, Leaflet, Phosphor Icons, Archivo, IBM Plex Sans, and Geist Mono.
-
-### Team
-
-| Member | Role | Primary Responsibilities |
-| --- | --- | --- |
-| **Raj Khan** | Backend | FastAPI architecture, SQLite schema and WAL setup, 3-role RBAC authentication, atomic accept flow, GSM-7 SMS codec, deterministic triage engine, capability-matched routing, crash detector service, facility data curation, evaluation suite, and pytest coverage. |
-| **Poulami Kundu** | Frontend | React 19 + Vite PWA interface, responsive mobile-first layouts, emergency SOS flow and medical card, offline first-aid UI, interactive Leaflet hospital map, crash detector replay monitor, hospital inbox and coordinator dashboards, accessibility, and plain-English UX copy. |

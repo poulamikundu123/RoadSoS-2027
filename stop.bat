@@ -38,7 +38,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command ^
   "  ($_.Name -match '^(python|node|cmd)\.exe$') -and ( " ^
   "    ($_.CommandLine -match 'uvicorn\s+backend\.main:app') -or " ^
   "    ($_.CommandLine -match 'RoadSoS (Backend|Frontend)') -or " ^
-  "    ($_.CommandLine -match 'Road-Safety-2027.*vite') " ^
+  "    ($_.CommandLine -match 'RoadSoS-2027.*vite') " ^
   "  ) " ^
   "} | ForEach-Object { " ^
   "  Kill-Tree -procId $_.ProcessId -label ('Process ' + $_.Name) " ^
